@@ -2,25 +2,25 @@
 
 I'm **Jacem Gharrad**, a software developer at **42 Le Havre**. I build systems software, AI agents and web applications on **Linux** and **Windows**. I’ve started my cybersecurity specialization with **Rainfall**.
 
-![Programming languages · C, C++, Python, Go and JavaScript. Systems and tools · Linux, Windows, Docker, Bash and PowerShell.](./languages.gif)
+![Programming languages · C, C++, Python, Go and JavaScript. Systems and tools · Linux, Windows, Docker, Bash and Git.](./languages.gif)
 
 I speak **French, German, English and Arabic**.
 
-[Selected work](#selected-work) · [Projects at 42](#projects-at-42) · [Hackathons](#hackathons)
+[Selected work](#selected-work) · [Projects at 42](#projects-at-42) · [Hackathons](#hackathons) · [Creative work](#creative-work)
 
 ## Selected work
 
 ![Agent Smith · An agent plans an action, takes it and checks the result before deciding what comes next.](./agent.gif)
 
-**Agent Smith** · My work with AI agents focuses on the decision after a tool returns a result. Does the agent have enough information to stop, or should it take another step?
+**Agent Smith** · I explored how an AI agent decides whether to stop or take another step after a tool returns a result.
 
 ![RAG Against the Machine · Relevant passages move from a search index into the context used to generate an answer.](./rag.gif)
 
-**RAG Against the Machine** · I worked on retrieval-augmented generation for codebase questions. The first challenge is finding the passages that contain the evidence the model needs.
+**RAG Against the Machine** · I worked on retrieval-augmented generation (RAG) for questions about a codebase. My focus was finding the code snippets that support each answer.
 
 ![ft_transcendence · A browser sends a request, the server responds and the interface updates.](./web.gif)
 
-**ft_transcendence** · My final web project in the Common Core at 42. The animation follows a single interaction across the boundary between the browser and the server.
+**ft_transcendence** · My final web project in the 42 Common Core. The animation shows how a browser sends a request and updates the page when the server responds.
 
 *These animations illustrate the concepts behind the projects.*
 
@@ -59,7 +59,7 @@ I completed eleven Python modules as part of the Common Core. The exercises cove
 
 ![A-Maze-ing · A 106-move solution through a 17 × 13 maze, around 18 locked cells forming 42.](./maze.gif)
 
-With yderridj, I built a Python maze generator. We set aside 18 cells to draw “42” and used depth-first search to carve passages around them. Breadth-first search finds a shortest path. With seed 42, our 17 × 13 grid takes 106 moves to solve.
+yderridj and I built a maze generator in Python. We set aside 18 cells to draw “42” and used depth-first search to carve passages around them. Breadth-first search finds a shortest path. With seed 42, our 17 × 13 grid takes 106 moves to solve.
 
 </details>
 
@@ -83,7 +83,7 @@ At each step, the decoder rules out tokens that would make the function name inv
 
 ![Minitalk sends J as 01001010. SIGUSR1 sends one and SIGUSR2 sends zero.](./letter.gif)
 
-The first letter of my name takes eight signals to send. My client sends the most significant bit first, and the server reconstructs the byte.
+My client sends the letter **J** as eight signals, one for each bit of its ASCII code (01001010). The most significant bit goes first, and the server reconstructs the byte.
 
 </details>
 
