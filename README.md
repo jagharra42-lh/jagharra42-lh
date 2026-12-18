@@ -1,51 +1,18 @@
-![Jacem Gharrad · jagharra · software developer at 42 Le Havre](./nightfall.gif)
+<div><img width="100%" src="./nightfall.gif" alt="Jacem Gharrad · jagharra · software developer at 42 Le Havre"><br>
+<img width="100%" src="./dark/intro.png" alt="I'm Jacem Gharrad, a software developer at 42 Le Havre. I build systems software, AI agents and web applications on Linux and Windows. I’ve started my cybersecurity specialization with Rainfall. I speak French, German, English and Arabic."><br>
+<img width="100%" src="./languages-git.gif" alt="Programming languages · C, C++, Python, Go and JavaScript. Systems and tools · Linux, Windows, Docker, Bash and Git."></div>
 
-I'm **Jacem Gharrad**, a software developer at **42 Le Havre**. I build systems software, AI agents and web applications on **Linux** and **Windows**. I’ve started my cybersecurity specialization with **Rainfall**.
+[Selected work](#selected-work) · [Projects at 42](#projects-at-42) · [Hackathons](#hackathons) · [Creative work](#creative-work) · [Text version](./profile-text.md)
 
-![Programming languages · C, C++, Python, Go and JavaScript. Systems and tools · Linux, Windows, Docker, Bash and Git.](./languages-git.gif)
+<div><a name="selected-work"></a><img width="100%" src="./dark/selected.png" alt="Selected work"><br>
+<img width="100%" src="./agent.gif" alt="Agent Smith · An agent plans an action, takes it and checks the result before deciding what comes next."><br>
+<img width="100%" src="./dark/agent.png" alt="Agent Smith · I explored how an AI agent decides whether to stop or take another step after a tool returns a result. "><br>
+<img width="100%" src="./rag.gif" alt="RAG Against the Machine · Relevant passages move from a search index into the context used to generate an answer."><br>
+<img width="100%" src="./dark/rag.png" alt="RAG Against the Machine · I worked on retrieval-augmented generation (RAG) for questions about a codebase. My focus was finding the code snippets that support each answer. "><br>
+<img width="100%" src="./web.gif" alt="ft_transcendence · A browser sends a request, the server responds and the interface updates."><br>
+<img width="100%" src="./dark/web.png" alt="ft_transcendence · My final web project in the 42 Common Core. The animation shows how a browser sends a request and updates the page when the server responds. These animations illustrate the concepts behind the projects."></div>
 
-I speak **French, German, English and Arabic**.
-
-[Selected work](#selected-work) · [Projects at 42](#projects-at-42) · [Hackathons](#hackathons) · [Creative work](#creative-work)
-
-## Selected work
-
-![Agent Smith · An agent plans an action, takes it and checks the result before deciding what comes next.](./agent.gif)
-
-**Agent Smith** · I explored how an AI agent decides whether to stop or take another step after a tool returns a result.
-
-![RAG Against the Machine · Relevant passages move from a search index into the context used to generate an answer.](./rag.gif)
-
-**RAG Against the Machine** · I worked on retrieval-augmented generation (RAG) for questions about a codebase. My focus was finding the code snippets that support each answer.
-
-![ft_transcendence · A browser sends a request, the server responds and the interface updates.](./web.gif)
-
-**ft_transcendence** · My final web project in the 42 Common Core. The animation shows how a browser sends a request and updates the page when the server responds.
-
-*These animations illustrate the concepts behind the projects.*
-
-## Projects at 42
-
-| Project | Focus |
-| --- | --- |
-| **ft_transcendence** | Full-stack web development |
-| **Agent Smith** | AI agents and tool use |
-| **RAG Against the Machine** | Retrieval and grounded answers |
-| **Call Me Maybe** | Constrained function calling |
-| **The Answer Protocol** | C++ programming |
-| **Inception** | Docker Compose and Linux services |
-| **Codexion** | POSIX threads and scheduling |
-| **Fly-in** | Drone routing and traffic scheduling |
-| **A-Maze-ing** | Maze generation and pathfinding |
-| **NetPractice** | IP addressing and routing |
-| **Pac-Man** | Game programming |
-| **Born2beroot** | Linux system administration |
-| **push_swap** | Sorting with two stacks |
-| **Minitalk** | Unix signals between processes |
-| **get_next_line** | Buffered file reading |
-| **ft_printf** | Variadic arguments and formatting |
-| **Libft** | C strings, memory and linked lists |
-| **Rainfall** | Cybersecurity specialization · in progress |
+<a name="projects-at-42"></a><img width="100%" src="./dark/projects.png" alt="Projects at 42. Project — Focus. ft_transcendence — Full-stack web development. Agent Smith — AI agents and tool use. RAG Against the Machine — Retrieval and grounded answers. Call Me Maybe — Constrained function calling. The Answer Protocol — C++ programming. Inception — Docker Compose and Linux services. Codexion — POSIX threads and scheduling. Fly-in — Drone routing and traffic scheduling. A-Maze-ing — Maze generation and pathfinding. NetPractice — IP addressing and routing. Pac-Man — Game programming. Born2beroot — Linux system administration. push_swap — Sorting with two stacks. Minitalk — Unix signals between processes. get_next_line — Buffered file reading. ft_printf — Variadic arguments and formatting. Libft — C strings, memory and linked lists. Rainfall — Cybersecurity specialization · in progress">
 
 <details>
 <summary>Python Modules 00–10</summary>
@@ -87,14 +54,7 @@ My client sends the letter **J** as eight signals, one for each bit of its ASCII
 
 </details>
 
-## Hackathons
-
-![Transdev · First place. Safran Nacelles · Top two. DINUM · OrgaMind.](./events.gif)
-
-I took **first place at Transdev** in Le Havre. My team finished in the **top two at Safran Nacelles**. At DINUM, I worked on **OrgaMind**.
-
-## Creative work
-
-I build personal web projects and contributed to the game **Chromagone**. I use **Blender** and **Cinema 4D** for 3D work and **Spine 2D** for animation.
-
-[![Connect with Jacem Gharrad on LinkedIn](./contact.png)](https://www.linkedin.com/in/jacem-gharrad-47b347149/)
+<div><a name="hackathons"></a><img width="100%" src="./dark/hackathons.png" alt="Hackathons. I took first place at Transdev in Le Havre. My team finished in the top two at Safran Nacelles. At DINUM, I worked on OrgaMind."><br>
+<img width="100%" src="./events.gif" alt="Transdev · First place. Safran Nacelles · Top two. DINUM · OrgaMind."><br>
+<a name="creative-work"></a><img width="100%" src="./dark/creative.png" alt="Creative work. I build personal web projects and contributed to the game Chromagone. I use Blender and Cinema 4D for 3D work and Spine 2D for animation."><br>
+<a href="https://www.linkedin.com/in/jacem-gharrad-47b347149/"><img width="100%" src="./contact.png" alt="Connect with Jacem Gharrad on LinkedIn"></a></div>
