@@ -5,14 +5,43 @@
 [Selected work](#selected-work) · [Projects at 42](#projects-at-42) · [Hackathons](#hackathons) · [Creative work](#creative-work) · [Text version](./profile-text.md)
 
 <div><a name="selected-work"></a><img width="100%" src="./dark/selected.png" alt="Selected work"><br>
-<img width="100%" src="./agent.gif" alt="Agent Smith · An agent plans an action, takes it and checks the result before deciding what comes next."><br>
+<a name="demo-agent"></a><img width="100%" src="./agent.gif" alt="Agent Smith · An agent plans an action, takes it and checks the result before deciding what comes next."><br>
 <img width="100%" src="./dark/agent.png" alt="Agent Smith · I explored how an AI agent decides whether to stop or take another step after a tool returns a result. "><br>
-<img width="100%" src="./rag.gif" alt="RAG Against the Machine · Relevant passages move from a search index into the context used to generate an answer."><br>
+<a name="demo-rag"></a><img width="100%" src="./rag.gif" alt="RAG Against the Machine · Relevant passages move from a search index into the context used to generate an answer."><br>
 <img width="100%" src="./dark/rag.png" alt="RAG Against the Machine · I worked on retrieval-augmented generation (RAG) for questions about a codebase. My focus was finding the code snippets that support each answer. "><br>
-<img width="100%" src="./web.gif" alt="ft_transcendence · A browser sends a request, the server responds and the interface updates."><br>
+<a name="demo-web"></a><img width="100%" src="./web.gif" alt="ft_transcendence · A browser sends a request, the server responds and the interface updates."><br>
 <img width="100%" src="./dark/web.png" alt="ft_transcendence · My final web project in the 42 Common Core. The animation shows how a browser sends a request and updates the page when the server responds. These animations illustrate the concepts behind the projects."></div>
 
-<a name="projects-at-42"></a><img width="100%" src="./dark/projects.png" alt="Projects at 42. Project — Focus. ft_transcendence — Full-stack web development. Agent Smith — AI agents and tool use. RAG Against the Machine — Retrieval and grounded answers. Call Me Maybe — Constrained function calling. The Answer Protocol — C++ programming. Inception — Docker Compose and Linux services. Codexion — POSIX threads and scheduling. Fly-in — Drone routing and traffic scheduling. A-Maze-ing — Maze generation and pathfinding. NetPractice — IP addressing and routing. Pac-Man — Game programming. Born2beroot — Linux system administration. push_swap — Sorting with two stacks. Minitalk — Unix signals between processes. get_next_line — Buffered file reading. ft_printf — Variadic arguments and formatting. Libft — C strings, memory and linked lists. Rainfall — Cybersecurity specialization · in progress">
+<a name="projects-at-42"></a><a name="projects-42"></a><img width="100%" src="./dark/projects-header.png" alt="Projects at 42">
+
+| Project | Area | What I built |
+| --- | --- | --- |
+| [ft_transcendence](#demo-web) | Full stack | A web application with a browser interface and server-side logic. |
+| [Agent Smith](#demo-agent) | AI agents | An agent that checks a tool’s result before deciding whether to take another step. |
+| [RAG Against the Machine](#demo-rag) | AI · Retrieval | A system that finds code snippets to support answers about a codebase. |
+| [Call Me Maybe](#demo-tools) | AI · Decoding | A decoder that limits token choices to produce valid function calls. |
+| Inception | Docker · Linux | A set of Linux services configured and run together with Docker Compose. |
+| Codexion | Concurrency | A scheduler that coordinates work across POSIX threads. |
+| [A-Maze-ing](#demo-maze) | Python · Algorithms | A maze generator that carves passages with depth-first search and finds a shortest path with breadth-first search. |
+
+<details>
+<summary><strong>Show 11 more projects at 42</strong></summary>
+
+| Project | Area | Summary |
+| --- | --- | --- |
+| Rainfall | Cybersecurity | Binary analysis exercises for my cybersecurity specialization. *In progress.* |
+| The Answer Protocol | C++ | Programming exercises in C++. |
+| Fly-in | Routing | Plans drone routes and schedules traffic through a network. |
+| NetPractice | Networking | Exercises in configuring IP addresses, subnets and routes. |
+| Pac-Man | Game development | A maze game built around movement, collecting pellets and avoiding ghosts. |
+| Born2beroot | Linux | A Linux server configured with user accounts and access controls. |
+| push_swap | C · Algorithms | Sorts numbers using two stacks and a limited set of operations. |
+| [Minitalk](#demo-letter) | C · UNIX signals | Sends text between two processes one bit at a time using UNIX signals. |
+| get_next_line | C · File I/O | Reads one line at a time and saves unused bytes for the next call. |
+| ft_printf | C · Formatting | Formats and prints values passed through a variable argument list. |
+| Libft | C · Library | Reusable functions for strings, memory and linked lists. |
+
+</details>
 
 <details>
 <summary>Python Modules 00–10</summary>
@@ -20,6 +49,8 @@
 I completed eleven Python modules as part of the Common Core. The exercises covered topics including exceptions, object-oriented programming and data handling.
 
 </details>
+
+<a name="demo-maze"></a>
 
 <details>
 <summary><strong>A-Maze-ing</strong> · Follow a 106-move solution</summary>
@@ -29,6 +60,8 @@ I completed eleven Python modules as part of the Common Core. The exercises cove
 yderridj and I built a maze generator in Python. We set aside 18 cells to draw “42” and used depth-first search to carve passages around them. Breadth-first search finds a shortest path. With seed 42, our 17 × 13 grid takes 106 moves to solve.
 
 </details>
+
+<a name="demo-tools"></a>
 
 <details>
 <summary><strong>Call Me Maybe</strong> · Inspect a function call</summary>
@@ -44,6 +77,8 @@ Given the request “Reverse the string ‘hello’”, my program produced this
 At each step, the decoder rules out tokens that would make the function name invalid. Selecting the right tool for the request is a separate problem.
 
 </details>
+
+<a name="demo-letter"></a>
 
 <details>
 <summary><strong>Minitalk</strong> · Watch a letter travel between processes</summary>
