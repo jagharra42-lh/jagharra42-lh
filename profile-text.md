@@ -1,4 +1,4 @@
-![Jacem Gharrad · jagharra · software developer at 42 Le Havre](./nightfall.gif)
+![Jacem Gharrad · jagharra · software developer at 42 Le Havre](./horizon.gif)
 
 I'm **Jacem Gharrad**, a software developer at **42 Le Havre**. I build systems software, AI agents and web applications on **Linux** and **Windows**. I’ve started my cybersecurity specialization with **Rainfall**.
 
@@ -32,29 +32,31 @@ I speak **French, German, English and Arabic**.
 
 ## Projects at 42
 
+*Project names link to private repositories and require access. Demos are public.*
+
 | Project | Area | What I built |
 | --- | --- | --- |
-| [ft_transcendence](#demo-web) | Full stack | A web application with a browser interface and server-side logic. |
-| [Agent Smith](#demo-agent) | AI agents | An agent that checks a tool’s result before deciding whether to take another step. |
-| [RAG Against the Machine](#demo-rag) | AI · Retrieval | A system that finds code snippets to support answers about a codebase. |
-| [Call Me Maybe](#demo-tools) | AI · Decoding | A decoder that limits token choices to produce valid function calls. |
+| [ft_transcendence](https://github.com/jagharra42-lh/transcendance-) | Full stack | A web application with a browser interface and server-side logic. [Demo](#demo-web) |
+| Agent Smith | AI agents | An agent that checks a tool’s result before deciding whether to take another step. [Demo](#demo-agent) |
+| RAG Against the Machine | AI · Retrieval | A system that finds code snippets to support answers about a codebase. [Demo](#demo-rag) |
+| [Call Me Maybe](https://github.com/jagharra42-lh/call_me_maybe) | AI · Decoding | A decoder that limits token choices to produce valid function calls. [Demo](#demo-tools) |
 | Inception | Docker · Linux | A set of Linux services configured and run together with Docker Compose. |
-| Codexion | Concurrency | A scheduler that coordinates work across POSIX threads. |
-| [A-Maze-ing](#demo-maze) | Python · Algorithms | A maze generator that carves passages with depth-first search and finds a shortest path with breadth-first search. |
+| [Codexion](https://github.com/jagharra42-lh/codexion) | Concurrency | A scheduler that coordinates work across POSIX threads. |
+| [A-Maze-ing](https://github.com/jagharra42-lh/A-Maze-ing) | Python · Algorithms | A maze generator that carves passages with depth-first search and finds a shortest path with breadth-first search. [Demo](#demo-maze) |
 
 | Project | Area | Summary |
 | --- | --- | --- |
 | Rainfall | Cybersecurity | Binary analysis exercises for my cybersecurity specialization. *In progress.* |
 | The Answer Protocol | C++ | Programming exercises in C++. |
-| Fly-in | Routing | Plans drone routes and schedules traffic through a network. |
+| [Fly-in](https://github.com/jagharra42-lh/fly_in) | Routing | Plans drone routes and schedules traffic through a network. |
 | NetPractice | Networking | Exercises in configuring IP addresses, subnets and routes. |
 | Pac-Man | Game development | A maze game built around movement, collecting pellets and avoiding ghosts. |
-| Born2beroot | Linux | A Linux server configured with user accounts and access controls. |
-| push_swap | C · Algorithms | Sorts numbers using two stacks and a limited set of operations. |
-| [Minitalk](#demo-letter) | C · UNIX signals | Sends text between two processes one bit at a time using UNIX signals. |
-| get_next_line | C · File I/O | Reads one line at a time and saves unused bytes for the next call. |
-| ft_printf | C · Formatting | Formats and prints values passed through a variable argument list. |
-| Libft | C · Library | Reusable functions for strings, memory and linked lists. |
+| [Born2beroot](https://github.com/jagharra42-lh/Born2beroot) | Linux | A Linux server configured with user accounts and access controls. |
+| [push_swap](https://github.com/jagharra42-lh/push_swap) | C · Algorithms | Sorts numbers using two stacks and a limited set of operations. |
+| Minitalk | C · UNIX signals | Sends text between two processes one bit at a time using UNIX signals. [Demo](#demo-letter) |
+| [get_next_line](https://github.com/jagharra42-lh/GET_NEXT_LINE) | C · File I/O | Reads one line at a time and saves unused bytes for the next call. |
+| [ft_printf](https://github.com/jagharra42-lh/FT_PRINTF) | C · Formatting | Formats and prints values passed through a variable argument list. |
+| [Libft](https://github.com/jagharra42-lh/LIBFT) | C · Library | Reusable functions for strings, memory and linked lists. |
 
 <details>
 <summary>Python Modules 00–10</summary>
