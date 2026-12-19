@@ -1,4 +1,4 @@
-![Jacem Gharrad · Software developer · Cybersecurity. A glass shield filters animated data streams.](./assets/prism.webp)
+![Jacem Gharrad · Software developer · Cybersecurity, AI agents, 3D design and 2D animation. A miniature train circles a city built on a circuit board.](./assets/city.webp)
 
 I'm **Jacem Gharrad**, a software developer at **42 Le Havre**. I build systems software, AI agents and web applications on **Linux** and **Windows**. I’ve started my cybersecurity specialization with **Rainfall**.
 
