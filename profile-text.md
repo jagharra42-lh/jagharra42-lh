@@ -1,4 +1,4 @@
-![Jacem Gharrad · Software Developer. A developer in a backwards cap jumps across the keys spelling my name. When he lands on Enter, an open padlock closes and the file changes from shared to private.](./assets/keylock.webp)
+![Jacem Gharrad · Software Developer. A developer in a backwards cap jumps across the keys spelling my name. When he lands on Enter, a turbine spins up in the space bar and waves of light travel across the keyboard.](./assets/keymotor.webp)
 
 I'm **Jacem Gharrad**, a software developer at **42 Le Havre**. I build systems software, AI agents and web applications on **Linux** and **Windows**. I’ve started my cybersecurity specialization with **Rainfall**.
 
