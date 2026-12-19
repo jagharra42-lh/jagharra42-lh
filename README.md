@@ -1,4 +1,4 @@
-<div><img width="100%" src="./assets/city.webp" alt="Jacem Gharrad · Software developer · Cybersecurity, AI agents, 3D design and 2D animation. A miniature train circles a city built on a circuit board."><br>
+<div><img width="100%" src="./assets/flight.webp" alt="Jacem Gharrad · Software developer and 3D artist. Code fragments form the turquoise and orange wings of a kingfisher."><br>
 <img width="100%" src="./dark/intro.png" alt="I'm Jacem Gharrad, a software developer at 42 Le Havre. I build systems software, AI agents and web applications on Linux and Windows. I’ve started my cybersecurity specialization with Rainfall. I speak French, German, English and Arabic."><br>
 <img width="100%" src="./languages-git.gif" alt="Programming languages · C, C++, Python, Go and JavaScript. Systems and tools · Linux, Windows, Docker, Bash and Git."></div>
 
