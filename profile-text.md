@@ -1,4 +1,4 @@
-![Jacem Gharrad · jagharra · software developer at 42 Le Havre](./horizon.gif)
+![Jacem Gharrad · jagharra · software developer at 42 Le Havre](./assets/quai.gif)
 
 I'm **Jacem Gharrad**, a software developer at **42 Le Havre**. I build systems software, AI agents and web applications on **Linux** and **Windows**. I’ve started my cybersecurity specialization with **Rainfall**.
 
