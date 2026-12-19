@@ -1,4 +1,4 @@
-![Jacem Gharrad · Software developer · Systems, AI and cybersecurity. A developer in a backwards cap writes code and runs tests at sunset.](./assets/studio.webp)
+![Jacem Gharrad · Software developer · Systems, AI and cybersecurity. An illustrated portrait of Jacem wearing a backwards cap and headphones at his desk.](./assets/atelier.webp)
 
 I'm **Jacem Gharrad**, a software developer at **42 Le Havre**. I build systems software, AI agents and web applications on **Linux** and **Windows**. I’ve started my cybersecurity specialization with **Rainfall**.
 
