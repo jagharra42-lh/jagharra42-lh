@@ -1,4 +1,4 @@
-![Jacem Gharrad · Software developer · Systems, AI and cybersecurity. An animated processor reveals its layers.](./assets/core.gif)
+![Jacem Gharrad · Software developer · Systems, AI and cybersecurity. A wave of code moves through my name.](./assets/syntax.webp)
 
 I'm **Jacem Gharrad**, a software developer at **42 Le Havre**. I build systems software, AI agents and web applications on **Linux** and **Windows**. I’ve started my cybersecurity specialization with **Rainfall**.
 
