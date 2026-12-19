@@ -1,4 +1,4 @@
-![Jacem Gharrad · Software developer and 3D artist. Code fragments form the turquoise and orange wings of a kingfisher.](./assets/flight.webp)
+![Jacem Gharrad · Software developer. A push_swap demo sorts 4, 1, 6, 2, 5, 3 in eleven operations using two stacks.](./assets/sort.webp)
 
 I'm **Jacem Gharrad**, a software developer at **42 Le Havre**. I build systems software, AI agents and web applications on **Linux** and **Windows**. I’ve started my cybersecurity specialization with **Rainfall**.
 
