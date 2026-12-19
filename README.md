@@ -1,6 +1,6 @@
-<div><img width="100%" src="./assets/keymotor.webp" alt="Jacem Gharrad · Software Developer. A developer in a backwards cap jumps across the keys spelling my name. When he lands on Enter, a turbine spins up in the space bar and waves of light travel across the keyboard."><br>
+<div><picture><source media="(min-width: 768px)" srcset="https://raw.githubusercontent.com/jagharra42-lh/jagharra42-lh/main/assets/keymotor.webp"><img width="100%" src="./assets/keymotor-mobile.webp" alt="Jacem Gharrad · Software Developer. A developer in a backwards cap jumps across the keys spelling my name. When he lands on Enter, a turbine spins up in the space bar and waves of light travel across the keyboard."></picture><br>
 <img width="100%" src="./dark/intro.png" alt="I'm Jacem Gharrad, a software developer at 42 Le Havre. I build systems software, AI agents and web applications on Linux and Windows. I’ve started my cybersecurity specialization with Rainfall. I speak French, German, English and Arabic."><br>
-<img width="100%" src="./languages-git.gif" alt="Programming languages · C, C++, Python, Go and JavaScript. Systems and tools · Linux, Windows, Docker, Bash and Git."></div>
+<picture><source media="(min-width: 768px)" srcset="https://raw.githubusercontent.com/jagharra42-lh/jagharra42-lh/main/languages-git.gif"><img width="100%" src="./assets/languages-git-mobile.webp" alt="Programming languages · C, C++, Python, Go and JavaScript. Systems and tools · Linux, Windows, Docker, Bash and Git."></picture></div>
 
 [Selected work](#selected-work) · [Projects at 42](#projects-at-42) · [Hackathons](#hackathons) · [Creative work](#creative-work) · [Text version](./profile-text.md)
 
