@@ -1,4 +1,4 @@
-![Jacem Gharrad · Software Developer. A little robot spells out my name on a custom mechanical keyboard. The keys light up, then the robot waves as the keyboard displays Hello, World!](./assets/keybot-hello.webp)
+![Jacem Gharrad · Software Developer. A developer in a backwards cap jumps across the keys spelling my name. In a Linux permissions demo, chmod 600 .env removes read access for the group and others.](./assets/keyguard.webp)
 
 I'm **Jacem Gharrad**, a software developer at **42 Le Havre**. I build systems software, AI agents and web applications on **Linux** and **Windows**. I’ve started my cybersecurity specialization with **Rainfall**.
 
