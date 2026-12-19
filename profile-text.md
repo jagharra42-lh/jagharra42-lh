@@ -1,4 +1,4 @@
-![Jacem Gharrad · Software Developer. A little robot spells out my name on a custom mechanical keyboard. Each key lights up as it lands.](./assets/keybot.webp)
+![Jacem Gharrad · Software Developer. A little robot spells out my name on a custom mechanical keyboard. The keys light up, then the robot waves as the keyboard displays Hello, World!](./assets/keybot-hello.webp)
 
 I'm **Jacem Gharrad**, a software developer at **42 Le Havre**. I build systems software, AI agents and web applications on **Linux** and **Windows**. I’ve started my cybersecurity specialization with **Rainfall**.
 
