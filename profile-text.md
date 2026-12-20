@@ -106,9 +106,37 @@ My client sends the letter **J** as eight signals, one for each bit of its ASCII
 
 ## Hackathons
 
-![Transdev · First place. Safran Nacelles · Top two. DINUM · OrgaMind.](./events.gif)
+![Team projects at Transdev, Safran Nacelles and DINUM.](./events.gif)
 
-I took **first place at Transdev** in Le Havre. My team finished in the **top two at Safran Nacelles**. At DINUM, I worked on **OrgaMind**.
+### LiA Compagnon · Transdev Le Havre
+
+**1st place** · React Native, Expo, TypeScript
+
+Our team designed a mobile app for bus and tram drivers to check shifts and find short exercises for breaks. I built the HTML prototype and helped develop the mobile interface, including the time-off screen.
+
+[Private repository](https://github.com/Xblugs/HackathonTransdev_2026)
+
+**Teammates** · Pierre-Lucas Migliorini-Champagne · [Jeffrey Vega](https://github.com/jeffreyvega94) · Corentin Czerwinski
+
+### SynerProd Aero · Safran Nacelles
+
+**Top two** · Angular, FastAPI, Docker
+
+We built a dashboard for a thrust reverser assembly line. Using simulated production data, shift leads could assign operators to workstations and compare plans for upcoming shifts.
+
+[Private repository](https://github.com/KylianAUBRY/hackathon-safran)
+
+**Code contributors** · [@KylianAUBRY](https://github.com/KylianAUBRY) · [@psykokwak13](https://github.com/psykokwak13) · [@yzioual](https://github.com/yzioual)
+
+### OrgaMind · DINUM
+
+**AI email assistant** · Albert API, OCR, RAG
+
+We added an assistant to La Suite’s email app for French public servants. It summarizes conversations and scanned attachments, then helps draft replies using relevant documents.
+
+[Public repository](https://github.com/lilyyapinglang/orga_mind_ai_email)
+
+**Teammates** · [@lilyyapinglang](https://github.com/lilyyapinglang) · [@farinaleo](https://github.com/farinaleo) · [@suyangl](https://github.com/suyangl) · [@jujucc](https://github.com/jujucc) · [@balazsralph](https://github.com/balazsralph)
 
 ## Creative work
 

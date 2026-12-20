@@ -91,7 +91,38 @@ My client sends the letter **J** as eight signals, one for each bit of its ASCII
 
 </details>
 
-<div><a name="hackathons"></a><img width="100%" src="./dark/hackathons.png" alt="Hackathons. I took first place at Transdev in Le Havre. My team finished in the top two at Safran Nacelles. At DINUM, I worked on OrgaMind."><br>
-<img width="100%" src="./events.gif" alt="Transdev · First place. Safran Nacelles · Top two. DINUM · OrgaMind."><br>
-<a name="creative-work"></a><img width="100%" src="./dark/creative.png" alt="Creative work. I build personal web projects and contributed to the game Chromagone. I use Blender and Cinema 4D for 3D work and Spine 2D for animation."><br>
+<div><a name="hackathons"></a><img width="100%" src="./dark/hackathons.png" alt="Hackathons"><br>
+<img width="100%" src="./events.gif" alt="Team projects at Transdev, Safran Nacelles and DINUM."></div>
+
+### LiA Compagnon · Transdev Le Havre
+
+**1st place** · React Native, Expo, TypeScript
+
+Our team designed a mobile app for bus and tram drivers to check shifts and find short exercises for breaks. I built the HTML prototype and helped develop the mobile interface, including the time-off screen.
+
+[Private repository](https://github.com/Xblugs/HackathonTransdev_2026)
+
+**Teammates** · Pierre-Lucas Migliorini-Champagne · [Jeffrey Vega](https://github.com/jeffreyvega94) · Corentin Czerwinski
+
+### SynerProd Aero · Safran Nacelles
+
+**Top two** · Angular, FastAPI, Docker
+
+We built a dashboard for a thrust reverser assembly line. Using simulated production data, shift leads could assign operators to workstations and compare plans for upcoming shifts.
+
+[Private repository](https://github.com/KylianAUBRY/hackathon-safran)
+
+**Code contributors** · [@KylianAUBRY](https://github.com/KylianAUBRY) · [@psykokwak13](https://github.com/psykokwak13) · [@yzioual](https://github.com/yzioual)
+
+### OrgaMind · DINUM
+
+**AI email assistant** · Albert API, OCR, RAG
+
+We added an assistant to La Suite’s email app for French public servants. It summarizes conversations and scanned attachments, then helps draft replies using relevant documents.
+
+[Public repository](https://github.com/lilyyapinglang/orga_mind_ai_email)
+
+**Teammates** · [@lilyyapinglang](https://github.com/lilyyapinglang) · [@farinaleo](https://github.com/farinaleo) · [@suyangl](https://github.com/suyangl) · [@jujucc](https://github.com/jujucc) · [@balazsralph](https://github.com/balazsralph)
+
+<div><div><a name="creative-work"></a><img width="100%" src="./dark/creative.png" alt="Creative work. I build personal web projects and contributed to the game Chromagone. I use Blender and Cinema 4D for 3D work and Spine 2D for animation."><br>
 <a href="https://www.linkedin.com/in/jacem-gharrad-47b347149/"><img width="100%" src="./contact.png" alt="Connect with Jacem Gharrad on LinkedIn"></a></div>
